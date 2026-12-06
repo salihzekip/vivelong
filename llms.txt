@@ -32,6 +32,7 @@
 - [Cinsiyet ve Uzun Yaşam Paradoksu](https://vivelong.com/cinsiyet-ve-uzun-yasam/): Kadın/erkek lifespan-healthspan farkı ve cinsiyete özel stratejiler.
 
 ## Blog — Bilimsel Derinlemesine İncelemeler
+- [Tüm yazılar (blog dizini, en yenisi üstte)](https://vivelong.com/blog/) · English: https://vivelong.com/en/blog/
 - [Telomerler: Yaşam Sürenizin Biyolojik Saati](https://vivelong.com/blog/telomerler-nedir/)
 - [Otofaji: Hücrenin Öz-Temizleme Mucizesi](https://vivelong.com/blog/otofaji-nedir/)
 - [Epigenetik: Genleriniz Kaderiniz Değil](https://vivelong.com/blog/epigenetik-nedir/)
