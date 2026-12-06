@@ -64,6 +64,7 @@
 - [Lityum ve Alzheimer: Lityum Eksikliği Bulgusu ve Lityum Orotat İçin Kanıt Ne Diyor?](https://vivelong.com/blog/lityum-ve-alzheimer/): Harvard'ın 2025 Nature çalışması Alzheimer'lı beyinde lityum eksikliği buldu; farelerde lityum orotat hasarı geri çevirdi. İnsanlarda kanıt ne durumda? 2026 LATTICE sonuçları, içme suyu çalışmaları ve takviye uyarısı.
 - [Mikroplastikler ve Yaşlanma: Beyinde ve Damarda Mikroplastik Zararlı mı?](https://vivelong.com/blog/mikroplastikler-ve-yaslanma/): Beyinde ve damar plağında mikroplastik bulundu, plağında plastik olanlarda kalp krizi ve inme riski 4,53 kat yüksekti. Peki ölçümler güvenilir mi, nedensellik var mı? İnsan çalışmaları, yöntem tartışması ve maruziyeti azaltmanın verisi olan yolları.
 - [Alkali Diyetle Kilo Verme: Ayşegül Çoruhlu'nun Yaklaşımı ve Bilimin Söylediği](https://vivelong.com/blog/alkali-diyetle-kilo-verme/): Alkali diyetle kilo verilir mi? Dr. Ayşegül Çoruhlu'nun %80 alkali tabak kuralı, asidik ve alkali yiyecek listesi, örnek bir gün ve 2025-2026 çalışmalarının gösterdiği: kilo gidiyor, ama nedeni büyük olasılıkla pH değil.
+- [Alkali Diyet Zararlı mı? Riskler, Böbrek Soruları ve Kanıtlar](https://vivelong.com/blog/alkali-diyet-zararli-mi/): Alkali beslenme sağlıklı yetişkinlerin çoğu için güvenli. Riskler: böbrek hastalığında potasyum, karbonat içmek ve kan pH'ı iddiaları.
 
 ## English Pages (full parallel site under /en/)
 
@@ -119,6 +120,7 @@
 - [Lithium and Alzheimer's: What Does the Evidence Say About Lithium Deficiency and Lithium Orotate?](https://vivelong.com/en/blog/lithium-and-alzheimers/): Harvard's 2025 Nature study found lithium deficiency in the Alzheimer's brain; in mice, lithium orotate reversed the damage. Where does the human evidence stand? The 2026 LATTICE results, drinking-water studies and a supplement warning.
 - [Microplastics and Aging: Are Microplastics in the Brain and Arteries Harmful?](https://vivelong.com/en/blog/microplastics-and-aging/): Microplastics have been found in the brain and in arterial plaque, and people with plastic in their plaque had a 4.53 times higher risk of heart attack and stroke. But are the measurements reliable, and is there causation? The human studies, the methods debate, and the ways to reduce exposure that have data behind them.
 - [Alkaline Diet for Weight Loss: Dr. Ayşegül Çoruhlu's Approach and What the Science Says](https://vivelong.com/en/blog/alkaline-diet-weight-loss/): Can you lose weight on an alkaline diet? Turkish physician Dr. Ayşegül Çoruhlu's 80% alkaline plate rule, her lists of acid-forming and alkaline foods, a sample day, and what 2025-2026 studies show: the weight comes off, but most likely not because of pH.
+- [Is the Alkaline Diet Safe? Risks, Kidney Questions and What the Evidence Shows](https://vivelong.com/en/blog/is-alkaline-diet-safe/): For most healthy adults, eating the alkaline way is safe. The real risks: high potassium in kidney disease, baking soda drinks and false pH claims.
 
 ## Deutsch
 
