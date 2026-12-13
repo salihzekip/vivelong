@@ -65,6 +65,7 @@
 - [Mikroplastikler ve Yaşlanma: Beyinde ve Damarda Mikroplastik Zararlı mı?](https://vivelong.com/blog/mikroplastikler-ve-yaslanma/): Beyinde ve damar plağında mikroplastik bulundu, plağında plastik olanlarda kalp krizi ve inme riski 4,53 kat yüksekti. Peki ölçümler güvenilir mi, nedensellik var mı? İnsan çalışmaları, yöntem tartışması ve maruziyeti azaltmanın verisi olan yolları.
 - [Alkali Diyetle Kilo Verme: Ayşegül Çoruhlu'nun Yaklaşımı ve Bilimin Söylediği](https://vivelong.com/blog/alkali-diyetle-kilo-verme/): Alkali diyetle kilo verilir mi? Dr. Ayşegül Çoruhlu'nun %80 alkali tabak kuralı, asidik ve alkali yiyecek listesi, örnek bir gün ve 2025-2026 çalışmalarının gösterdiği: kilo gidiyor, ama nedeni büyük olasılıkla pH değil.
 - [Alkali Diyet Zararlı mı? Riskler, Böbrek Soruları ve Kanıtlar](https://vivelong.com/blog/alkali-diyet-zararli-mi/): Alkali beslenme sağlıklı yetişkinlerin çoğu için güvenli. Riskler: böbrek hastalığında potasyum, karbonat içmek ve kan pH'ı iddiaları.
+- [Berberin ve Uzun Yaşam: TikTok'ta "Doğal Ozempic", Kanıtlarda Ne Kadar Gerçek?](https://vivelong.com/blog/berberin-ve-uzun-yasam/): TikTok'ta 'doğal Ozempic' diye anılan berberin, 1.068 kişilik bir meta-analizde metformin kadar güçlü kan şekeri kontrolü sağlamadı ama 6 yıllık bir takipte kolon polip tekrarı riskini neredeyse yarıya indirdi.
 
 ## English Pages (full parallel site under /en/)
 
@@ -121,6 +122,7 @@
 - [Microplastics and Aging: Are Microplastics in the Brain and Arteries Harmful?](https://vivelong.com/en/blog/microplastics-and-aging/): Microplastics have been found in the brain and in arterial plaque, and people with plastic in their plaque had a 4.53 times higher risk of heart attack and stroke. But are the measurements reliable, and is there causation? The human studies, the methods debate, and the ways to reduce exposure that have data behind them.
 - [Alkaline Diet for Weight Loss: Dr. Ayşegül Çoruhlu's Approach and What the Science Says](https://vivelong.com/en/blog/alkaline-diet-weight-loss/): Can you lose weight on an alkaline diet? Turkish physician Dr. Ayşegül Çoruhlu's 80% alkaline plate rule, her lists of acid-forming and alkaline foods, a sample day, and what 2025-2026 studies show: the weight comes off, but most likely not because of pH.
 - [Is the Alkaline Diet Safe? Risks, Kidney Questions and What the Evidence Shows](https://vivelong.com/en/blog/is-alkaline-diet-safe/): For most healthy adults, eating the alkaline way is safe. The real risks: high potassium in kidney disease, baking soda drinks and false pH claims.
+- [Berberine and Longevity: TikTok's "Nature's Ozempic," How Real Is It?](https://vivelong.com/en/blog/berberine-and-longevity/): Called 'nature's Ozempic' on TikTok, berberine didn't beat metformin for blood sugar control in a 1,068-person meta-analysis, but it nearly halved colon polyp recurrence in a 6-year follow-up trial.
 
 ## Deutsch
 
